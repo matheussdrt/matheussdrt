@@ -16,7 +16,7 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### ▸ Sobre mim
 
 - 🎓 Cursando **Ciência da Computação** no Unipê (2024–2027)
 - 📊 Estagiário de **Análise de Dados** no **Grupo Energisa**, trabalhando com Power BI, Alteryx e SQL
@@ -26,7 +26,7 @@
 
 ---
 
-### 🛠️ Tecnologias e ferramentas
+### ▸ Tecnologias e ferramentas
 
 <div align="center">
 
@@ -46,7 +46,7 @@
 
 ---
 
-### 🚀 Projetos em destaque
+### ▸ Projetos em destaque
 
 | Projeto | O que faz | Stack |
 |---|---|---|
@@ -60,7 +60,7 @@
 
 ---
 
-### 📈 Trajetória
+### ▸ Trajetória
 
 ```text
 2024 ──────────────────────────────────────────────── 2027   Ciência da Computação (Unipê)
@@ -71,7 +71,7 @@
 
 ---
 
-### 🌐 Portfólio e contato
+### ▸ Portfólio e contato
 
 <div align="center">
 
